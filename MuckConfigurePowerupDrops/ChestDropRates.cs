@@ -4,8 +4,8 @@ public readonly struct ChestDropRates
 {
 	public ChestDropRates(float white, float blue, float orange)
 	{
-		White = white;
-		Blue = blue;
+		White = blue;
+		Blue = orange;
 		Orange = orange;
 	}
 	public float White { get; }
