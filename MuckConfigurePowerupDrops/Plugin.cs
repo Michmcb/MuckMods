@@ -24,19 +24,19 @@ public class Plugin : BaseUnityPlugin
 		char[] comma = new char[] { ',' };
 		string[] whitePowerups = Config.Bind("Main", "WhitePowerups", "Broccoli,Dumbbell,Jetpack,Orange Juice,Peanut Butter,Blue Pill,Red Pill,Sneaker,Robin Hood Hat,Spooo Bean", "The powerups that may drop from Common sources, such as bosses or Black/Brown chests. If this setting is empty, White powerups will not be modified. Specifying the same powerup multiple times increases its weight within this pool.").Value.Split(comma, StringSplitOptions.RemoveEmptyEntries);
 		string[] bluePowerups = Config.Bind("Main", "BluePowerups", "Bulldozer,Horseshoe,Danis Milk,Piggybank,Crimson Dagger,Dracula,Janniks Frog,Juice", "The powerups that may drop from Rare sources, such as bosses or Blue chests. If this setting is empty, Blue powerups will not be modified. Specifying the same powerup multiple times increases its weight within this pool.").Value.Split(comma, StringSplitOptions.RemoveEmptyEntries);
-		string[] orangePowerups = Config.Bind("Main", "OrangePowerups", "Adrenaline,Berserk,Checkered Shirt,Sniper Scope,Knuts Hammer,Wings of Glory,Enforcer", "The powerups that may drop from Legendary sources, such as bosses or Gold chests. If this setting is empty, Gold powerups will not be modified. Specifying the same powerup multiple times increases its weight within this pool.").Value.Split(comma, StringSplitOptions.RemoveEmptyEntries);
+		string[] orangePowerups = Config.Bind("Main", "OrangePowerups", "Adrenaline,Berserk,Checkered Shirt,Sniper Scope,Janniks Frog,Knuts Hammer,Wings of Glory,Enforcer", "The powerups that may drop from Legendary sources, such as bosses or Gold chests. If this setting is empty, Gold powerups will not be modified. Specifying the same powerup multiple times increases its weight within this pool.").Value.Split(comma, StringSplitOptions.RemoveEmptyEntries);
 
-		float blackChestWhiteDrop = Config.BindNonNegative("Probability", "BlackChestWhiteDrop", 0.9f, "The probability that a Black chest will drop a White powerup").Value;
-		float blackChestBlueDrop = Config.BindNonNegative("Probability", "BlackChestBlueDrop", 0.09f, "The probability that a Black chest will drop a Blue powerup").Value;
-		float blackChestOrangeDrop = Config.BindNonNegative("Probability", "BlackChestOrangeDrop", 0.01f, "The probability that a Black chest will drop an Orange powerup").Value;
+		float blackChestWhiteDrop = Config.BindNonNegative("Probability", "BlackChestWhiteDrop", 1f, "The probability that a Black chest will drop a White powerup").Value;
+		float blackChestBlueDrop = Config.BindNonNegative("Probability", "BlackChestBlueDrop", 1f, "The probability that a Black chest will drop a Blue powerup").Value;
+		float blackChestOrangeDrop = Config.BindNonNegative("Probability", "BlackChestOrangeDrop", 1f, "The probability that a Black chest will drop an Orange powerup").Value;
 
 		float brownChestWhiteDrop = Config.BindNonNegative("Probability", "BrownChestWhiteDrop", 0.803f, "The probability that a Brown chest will drop a White powerup").Value;
 		float brownChestBlueDrop = Config.BindNonNegative("Probability", "BrownChestBlueDrop", 0.185f, "The probability that a Brown chest will drop a Blue powerup").Value;
-		float brownChestOrangeDrop = Config.BindNonNegative("Probability", "BrownChestOrangeDrop", 0.012f, "The probability that a Brown chest will drop an Orange powerup").Value;
+		float brownChestOrangeDrop = Config.BindNonNegative("Probability", "BrownChestOrangeDrop", 0.99f, "The probability that a Brown chest will drop an Orange powerup").Value;
 
 		float blueChestWhiteDrop = Config.BindNonNegative("Probability", "BlueChestWhiteDrop", 0f, "The probability that a Blue chest will drop a White powerup").Value;
-		float blueChestBlueDrop = Config.BindNonNegative("Probability", "BlueChestBlueDrop", 0.86f, "The probability that a Blue chest will drop a Blue powerup").Value;
-		float blueChestOrangeDrop = Config.BindNonNegative("Probability", "BlueChestOrangeDrop", 0.15f, "The probability that a Blue chest will drop an Orange powerup").Value;
+		float blueChestBlueDrop = Config.BindNonNegative("Probability", "BlueChestBlueDrop", 0f, "The probability that a Blue chest will drop a Blue powerup").Value;
+		float blueChestOrangeDrop = Config.BindNonNegative("Probability", "BlueChestOrangeDrop", 1f, "The probability that a Blue chest will drop an Orange powerup").Value;
 
 		float goldChestWhiteDrop = Config.BindNonNegative("Probability", "GoldChestWhiteDrop", 0f, "The probability that a Gold chest will drop a White powerup").Value;
 		float goldChestBlueDrop = Config.BindNonNegative("Probability", "GoldChestBlueDrop", 0f, "The probability that a Gold chest will drop a Blue powerup").Value;
